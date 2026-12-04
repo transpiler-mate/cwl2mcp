@@ -9,6 +9,10 @@ A Transpiler Mate plugin deriving MCP tool definitions from parsed CWL v1.0–v1
 processes. CWL is authoritative for value structure; EOAP `mcp:Tool` supplies
 agent-facing metadata. This package does not execute CWL or run an MCP server.
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Installation and use
 
 ```bash
